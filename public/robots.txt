@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sarowaralam.dev/sitemap.xml
+
